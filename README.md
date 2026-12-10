@@ -9,7 +9,7 @@ PDF Studio is a set of 42 PDF tools for converting, organising, editing, printin
 | Folder | `.` (repo root) |
 | Live URL | https://pdfweave.netlify.app |
 | Category | B. PDF & Documents |
-| Sister projects | Docs Kit (`apps/fileconvertly`, fileconvertlab.netlify.app), Business Document Maker (`apps/dockit`, dockit.netlify.app), Office Letter Generator (`apps/letterkit`, letterkit.netlify.app), Printables (`apps/printkit`, printkit.netlify.app) |
+| Sister projects | Docs Kit (`apps/fileconvertly`, fileconvertlab.netlify.app), Business Document Maker (`apps/dockit`, toolvanta-dockit.netlify.app), Office Letter Generator (`apps/letterkit`, letterkit.netlify.app), Printables (`apps/printkit`, toolvanta-printkit.netlify.app) |
 | Local dev port | 4012 (`npm run dev`, then http://localhost:4012) |
 | Tools ready | 0 of 42. Every page is a placeholder `ToolPage` with a "Coming soon" line, so the live site shows only the coming-soon page |
 | Audience 1: students and applicants | Merging transcripts, degree scans and a CNIC copy into one file for a university or HEC portal, shrinking it under the portal's size limit, and turning phone photos of notes into a PDF |
